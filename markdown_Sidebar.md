@@ -7,7 +7,7 @@
 - 기본적인 용어에 대한 의미 정리
 - 배웠던 내용을 복습하기 쉽게 코드 위주로 정리
 
-## [Cheat Sheet](https://github.com/amlslt/study/tree/main/cheat%20sheethttps://github.com/amlslt/study/tree/main/cheat%20sheet)
+## [Cheat Sheet](https://github.com/amlslt/study/tree/main/cheat%20sheet)
 - 깃과 깃허브의 cheat sheet를 표를 통해 한눈에 보기 좋게 정리하였다.
 - 깃은 배웠던 친숙한 기능들을 명령어와 설명을 중심으로 정리
 - 깃허브는 다양한 기능과 제공되는 서비스를 정리
